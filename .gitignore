@@ -1,0 +1,12 @@
+# Virtual environments
+.venv/
+venv/
+
+# Cache folders
+.cache/
+
+# Generated reports only (not entire sql folder)
+sql/reports/
+
+# If reports folder exists at root
+reports/
