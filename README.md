@@ -45,15 +45,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Optional environment overrides
 
-```bash
-export VT_DB_HOST=4.247.151.69
-export VT_DB_PORT=5436
-export VT_DB_NAME=postgres
-export VT_DB_USER=ds_user
-export VT_DB_PASSWORD='LiveDS@2025'
-```
 
 ## Metric definitions implemented
 
